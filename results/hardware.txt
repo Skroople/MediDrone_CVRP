@@ -1,0 +1,4 @@
+Apple M3 Pro, 11 logical CPUs, Darwin 27.0.0, Python 3.13.13
+workers: 4
+budget scale: 1.0
+finished: 2026-11-11 13:53:05
