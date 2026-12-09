@@ -1,4 +1,4 @@
-# MediDrone Istanbul: CVRP with Clarke–Wright, Genetic Algorithm and Tabu Searc
+# MediDrone Istanbul: CVRP with Clarke–Wright, Genetic Algorithm and Tabu Search
 
 CMP3005 Analysis of Algorithms, Fall 2026–27. Team 6, Section 1, seed 18741.
 
